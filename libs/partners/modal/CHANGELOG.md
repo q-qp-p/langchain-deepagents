@@ -2,6 +2,22 @@
 
 # Changelog
 
+## [0.0.9](https://github.com/q-qp-p/langchain-deepagents/compare/langchain-modal==0.0.8...langchain-modal==0.0.9) (2026-12-06)
+
+
+### Features
+
+* add partner packages for modal and runloop ([#1207](https://github.com/q-qp-p/langchain-deepagents/issues/1207)) ([497846f](https://github.com/q-qp-p/langchain-deepagents/commit/497846f94432e058981fd7a1f5782d906f4383d2))
+* **sdk:** add per-command `timeout` override to `execute()` ([#1154](https://github.com/q-qp-p/langchain-deepagents/issues/1154)) ([49277d4](https://github.com/q-qp-p/langchain-deepagents/commit/49277d45a026c86b5bf176142dcb1dfc2c7643ae))
+
+
+### Bug Fixes
+
+* **modal:** handle per-file permission and directory errors ([#7241](https://github.com/q-qp-p/langchain-deepagents/issues/7241)) ([841d737](https://github.com/q-qp-p/langchain-deepagents/commit/841d737db72cd1549011426679a4c40aa26201d5))
+* **modal:** migrate `ModalSandbox` file I/O to `Sandbox.filesystem` API ([#7664](https://github.com/q-qp-p/langchain-deepagents/issues/7664)) ([ee2f341](https://github.com/q-qp-p/langchain-deepagents/commit/ee2f3413bf6d29a2d6e1defcf5e38bc0d681a334))
+* **modal:** require deepagents 0.7.x ([#5148](https://github.com/q-qp-p/langchain-deepagents/issues/5148)) ([ad6d1a3](https://github.com/q-qp-p/langchain-deepagents/commit/ad6d1a3547b5c0f9efc40ee5591c1a54b99652f4))
+* **sdk:** guard timeout forwarding for older backend packages ([#1461](https://github.com/q-qp-p/langchain-deepagents/issues/1461)) ([5fb4450](https://github.com/q-qp-p/langchain-deepagents/commit/5fb44505dd327fe88e8db6f3155cb442524b0788))
+
 ## [0.0.8](https://github.com/langchain-ai/deepagents/compare/langchain-modal==0.0.7...langchain-modal==0.0.8) (2026-11-13)
 
 ### Bug Fixes
